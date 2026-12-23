@@ -1,17 +1,26 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta http-equiv="refresh" content="0; url=./front-office.html"><meta name="theme-color" content="#0A0E17"><meta name="color-scheme" content="dark">
+<meta http-equiv="refresh" content="0; url=./front-office.html"><meta name="theme-color" content="#050607"><meta name="color-scheme" content="dark">
 <link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Front Office">
 <title>Front Office</title>
 <style>
-html,body{height:100%;margin:0;background:radial-gradient(120% 90% at 50% 0%,#111B33 0%,#0A0E17 45%,#07090F 100%);color:#E6ECF7;font:14px -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
-.box{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;transform:translateY(-5vh)}
-img{width:112px;height:112px;filter:drop-shadow(0 14px 44px rgba(108,155,255,.45))}
-.w{font-weight:800;font-size:20px;letter-spacing:.3em;text-transform:uppercase;margin-top:8px} .w b{color:#6C9BFF}
-.s{font-weight:500;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:#6B7A94}
-.bar{width:168px;height:3px;border-radius:2px;background:rgba(108,155,255,.14);overflow:hidden;margin-top:22px} .bar i{display:block;height:100%;width:42%;border-radius:2px;background:linear-gradient(90deg,#3B62B9,#6C9BFF);animation:sl 1.15s ease-in-out infinite}
-@keyframes sl{0%{transform:translateX(-110%)}100%{transform:translateX(290%)}}
-a{color:#9AA7BF;font-size:11.5px;text-decoration:none}
+html,body{height:100%;margin:0;background:#050607;color:#F3F5F8;font:16px/1.4 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;overflow:hidden}
+.box{position:relative;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;box-sizing:border-box;padding:0 24px 16vh;text-align:center}
+.mark{width:84px;height:94px;display:block}
+p{margin:26px 0 0;font-size:19px;font-weight:600;letter-spacing:-.02em}
+a{margin-top:6px;color:#98A0AC;font-size:14.5px;text-decoration:none}
+.field{position:absolute;left:0;right:0;bottom:0;width:100%;height:38%}
+.light{animation:go 1.6s cubic-bezier(.45,0,.3,1) infinite alternate}
+@keyframes go{from{transform:translateX(-300px)}to{transform:translateX(300px)}}
+@media(prefers-reduced-motion:reduce){.light{animation:none}}
 </style></head>
-<body><div class="box"><img src="./icons/icon-192.png" alt=""><div class="w">FRONT<b>&nbsp;OFFICE</b></div><div class="s">Fantasy Trade &amp; Roster Intelligence</div><div class="bar"><i></i></div><a href="./front-office.html">Opening your front office…</a></div></body></html>
+<body><div class="box">
+<svg class="mark" viewBox="0 0 100 112" aria-hidden="true"><path d="M50 4C64 12 79 16 93 17V55C93 82 76 99 50 108C24 99 7 82 7 55V17C21 16 36 12 50 4Z" fill="#F3F5F8"/><path d="M24 68L44 48L55 59L77 35M62 33H78.5V49.5" fill="none" stroke="#050607" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<p>Front Office</p><a href="./front-office.html">Opening your front office</a>
+<svg class="field" viewBox="0 0 800 300" preserveAspectRatio="xMidYMin slice" aria-hidden="true">
+<defs><linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".25" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity=".05"/></linearGradient><linearGradient id="l" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3B82FF" stop-opacity="0"/><stop offset=".2" stop-color="#3B82FF"/><stop offset="1" stop-color="#3B82FF" stop-opacity=".15"/></linearGradient><filter id="b" x="-400%" width="900%"><feGaussianBlur stdDeviation="14"/></filter></defs>
+<g stroke="url(#f)" stroke-width="1.6" fill="none"><path d="M399.9 20L400 300M350 20L300 300M450 20L500 300M300 20L200 300M500 20L600 300M250 20L100 300M550 20L700 300M200 20L0 300M600 20L800 300"/></g>
+<path d="M190 20H610" stroke="#fff" stroke-opacity=".16"/>
+<g class="light"><path d="M396 20h8v280h-8z" fill="url(#l)" filter="url(#b)"/><path d="M398.6 20h2.8v280h-2.8z" fill="url(#l)"/></g></svg>
+</div></body></html>
